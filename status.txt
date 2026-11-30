@@ -1,0 +1,40 @@
+00:10:53 budget (GITHUB_TOKEN, limit 5000): core 4803, graphql 4995, queue 12723, busy 0/16
+00:10:53 budget pace: 5 calls/min, 53 min to reset, slots allowed 16
+00:11:07 budget (GITHUB_TOKEN, limit 5000): core 4802, graphql 4995, queue 12723, busy 0/16
+00:11:07 budget pace: 4 calls/min, 53 min to reset, slots allowed 16
+00:11:11 review admission deferred: unable to save the queue row
+00:11:22 budget (GITHUB_TOKEN, limit 5000): core 4801, graphql 4995, queue 12723, busy 0/16
+00:11:22 budget pace: 4 calls/min, 53 min to reset, slots allowed 16
+00:11:37 budget (GITHUB_TOKEN, limit 5000): core 4799, graphql 4995, queue 12731, busy 0/16
+00:11:37 budget pace: 5 calls/min, 52 min to reset, slots allowed 16
+00:11:42 review admission deferred: unable to save the queue row
+00:11:52 budget (GITHUB_TOKEN, limit 5000): core 4798, graphql 4995, queue 12731, busy 0/16
+00:11:52 budget pace: 4 calls/min, 52 min to reset, slots allowed 16
+00:12:07 budget (GITHUB_TOKEN, limit 5000): core 4797, graphql 4995, queue 12731, busy 0/16
+00:12:07 budget pace: 4 calls/min, 52 min to reset, slots allowed 16
+00:12:12 review admission deferred: unable to save the queue row
+00:12:22 budget (GITHUB_TOKEN, limit 5000): core 4796, graphql 4995, queue 12731, busy 0/16
+00:12:22 budget pace: 4 calls/min, 52 min to reset, slots allowed 16
+00:12:37 budget (GITHUB_TOKEN, limit 5000): core 4795, graphql 4995, queue 12739, busy 0/16
+00:12:37 budget pace: 4 calls/min, 51 min to reset, slots allowed 16
+00:12:42 review admission deferred: unable to save the queue row
+00:12:52 budget (GITHUB_TOKEN, limit 5000): core 4794, graphql 4995, queue 12739, busy 0/16
+00:12:52 budget pace: 4 calls/min, 51 min to reset, slots allowed 16
+00:13:07 budget (GITHUB_TOKEN, limit 5000): core 4793, graphql 4995, queue 12739, busy 0/16
+00:13:08 budget pace: 4 calls/min, 51 min to reset, slots allowed 16
+00:13:12 review admission deferred: unable to save the queue row
+00:13:22 budget (GITHUB_TOKEN, limit 5000): core 4791, graphql 4995, queue 12739, busy 0/16
+00:13:22 budget pace: 5 calls/min, 51 min to reset, slots allowed 16
+00:13:24 pending: previous rejection reasons unavailable
+00:13:38 budget (GITHUB_TOKEN, limit 5000): core 4789, graphql 4994, queue 12747, busy 0/16
+00:13:38 budget pace: 5 calls/min, 50 min to reset, slots allowed 16
+00:13:42 review admission deferred: unable to save the queue row
+00:13:52 budget (GITHUB_TOKEN, limit 5000): core 4788, graphql 4994, queue 12747, busy 0/16
+00:13:52 budget pace: 4 calls/min, 50 min to reset, slots allowed 16
+00:14:08 budget (GITHUB_TOKEN, limit 5000): core 4787, graphql 4994, queue 12747, busy 0/16
+00:14:08 budget pace: 3 calls/min, 50 min to reset, slots allowed 16
+00:14:12 review admission deferred: unable to save the queue row
+00:14:22 budget (GITHUB_TOKEN, limit 5000): core 4786, graphql 4994, queue 12747, busy 0/16
+00:14:22 budget pace: 3 calls/min, 50 min to reset, slots allowed 16
+00:14:38 budget (GITHUB_TOKEN, limit 5000): core 4763, graphql 4994, queue 12755, busy 0/16
+00:14:38 budget pace: 30 calls/min, 49 min to reset, slots allowed 16
